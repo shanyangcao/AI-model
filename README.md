@@ -19,11 +19,11 @@
 
 在本地运行 AI Agent，保护数据隐私，无需依赖云端服务。
 
-| 工具 | 简介 | 适合场景 |
-|------|------|----------|
-| [OpenClaw](https://github.com/...) | 本地化 AI Agent 框架，支持工具调用与多步推理 | 构建自定义本地 Agent |
-| [Nanobot](https://github.com/...) | 轻量级 Agent 运行时，资源占用极低 | 边缘设备、低资源环境 |
-| [CoPaw（阿里云）](https://github.com/...) | 阿里云出品的 Agent 开发框架，生态完善 | 企业级 Agent 开发 |
+| 工具       | 简介                                   | 适用场景               |
+|----------------|--------------------------------------------|------------------------|
+| OpenClaw       | 本地化 AI Agent 框架，支持工具调用与多步推理 | 构建自定义本地 Agent   |
+| Nanobot        | 轻量级 Agent 运行时，资源占用极低           | 边缘设备、低资源环境   |
+| CoPaw（阿里云）| 阿里云出品的 Agent 开发框架，生态完善       | 企业级 Agent 开发      |
 
 **扩展阅读：**
 - [AutoGen](https://github.com/microsoft/autogen) — 微软出品，多 Agent 协作框架
